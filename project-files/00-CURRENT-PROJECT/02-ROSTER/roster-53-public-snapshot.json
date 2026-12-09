@@ -1,0 +1,703 @@
+{
+  "title": "HSS COMBAT 3D — Public-source roster snapshot",
+  "generated": "2026-12-09",
+  "fighter_count": 53,
+  "scope": "Publicly documented HSS/HSN fighter entries from selected official event cards, official fighter profiles, and HSN Lightweight rankings. This is not a complete all-time roster; the official dynamic records directory must be fully extracted and reconciled to confirm completeness.",
+  "verification_policy": {
+    "public_source_confirmed": "Name appears in an official HSS event card or HSN ranking page.",
+    "official_fighter_profile": "Name appears in an official fighter profile or its listed fight history.",
+    "unverified": "No sufficient official public source found; such names are not silently added."
+  },
+  "identity_policy": "No real-face likeness assets are included. Every in-game model is an original generic procedural avatar until an appropriately licensed/authorized likeness asset and reference are supplied.",
+  "sources": [
+    {
+      "label": "HSS Series 3 weigh-in / fight card",
+      "url": "https://holywings.com/id/siaran-pers/weigh-in-holywings-sport-show-series-3-bali-digelar-semua-peserta-penuhi-batas-berat-badan",
+      "scope": "HSS Series 3 participant names and matchups."
+    },
+    {
+      "label": "HSS Series 4 fight card",
+      "url": "https://holywings.com/id/siaran-pers/hss-series-4-bandung-umumkan-daftar-fighter-yang-akan-tanding-berlliana-lovell-lawan-dinar-candy-tanpa-persiapan",
+      "scope": "HSS Series 4 announced matchups."
+    },
+    {
+      "label": "HSN Lightweight rankings",
+      "url": "https://staging-hss.holywings.id/rankings/lightweight",
+      "scope": "HSN Lightweight ranking names and records."
+    },
+    {
+      "label": "Official HSS/HSN Fighter Records",
+      "url": "https://staging-hss.holywings.id/records",
+      "scope": "Official directory states it covers all fighters who competed in HSS and HSN; complete dynamic roster is not exposed in static extraction."
+    },
+    {
+      "label": "Paris Pernandes official fighter profile",
+      "url": "https://staging-hss.holywings.id/fighters/Paris-Pernandes",
+      "scope": "Profile and fight-history entries including Jekson Karmela, Series 1 and HSS Series 6."
+    },
+    {
+      "label": "Nikita Mirzani official fighter profile",
+      "url": "https://staging-hss.holywings.id/fighters/Nikita-Mirzani",
+      "scope": "Profile and fight-history entries including Series 2, HSS Fix 1 and Series 4."
+    }
+  ],
+  "fighters": [
+    {
+      "name": "Adit",
+      "events": [
+        "HSN Lightweight rankings"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Albert Zadrak",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Alex Muster",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Alexander Bajawa",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Andicka Mamesah",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Anthony Engelen",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Audrey Nehemia",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Aziz Calim",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Berlliana Lovell",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [
+        "Berlliana Lovel"
+      ],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record.",
+        "HSS Series 4 page uses both “Lovell” and “Lovel”; canonical display uses “Lovell”."
+      ]
+    },
+    {
+      "name": "Bokir Sasmita",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Defry Palulu",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Diky Dwi",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Dinar Candy",
+      "events": [
+        "HSS Series 3",
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Doni Sulaiman",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Egi Rozten",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Endi Junior",
+      "events": [
+        "HSS Series 3",
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Evgyni",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Farell Rashid",
+      "events": [
+        "HSN Lightweight rankings",
+        "HSS Series 3"
+      ],
+      "aliases": [
+        "Farrel Rashid"
+      ],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record.",
+        "HSN ranking page spells the name “Farrel Rashid”; HSS Series 3 press release spells it “Farell Rashid”. Merged as one roster entry; confirm canonical spelling with event owner."
+      ]
+    },
+    {
+      "name": "Filipus Rangga",
+      "events": [
+        "HSN Lightweight rankings"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Ghulba Fauzan",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Hadirman Waruwu",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Hendric Shinigami",
+      "events": [
+        "HSS Series 3",
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "I Ketut Subagia Adi",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "James Mokoginta",
+      "events": [
+        "HSN Lightweight rankings"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Jekson Karmela",
+      "events": [
+        "HSS Series 1"
+      ],
+      "aliases": [],
+      "verification": "official_fighter_profile",
+      "face_asset": "not_included_generic_game_avatar",
+      "profile_url": "https://staging-hss.holywings.id/fighters/Paris-Pernandes",
+      "notes": [
+        "Named as Paris Pernandes opponent in the official Paris Pernandes fighter history."
+      ]
+    },
+    {
+      "name": "Jeremiah Lakhawani",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Jerinx",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Katak Bhizer",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Lucky Hari",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Mark De Mori",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Martin Baker",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Martinus Lumbantobing",
+      "events": [
+        "HSN Lightweight rankings"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Matheos Horman",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Max McIntyre",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Michael Speed Sigarlaki",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [
+        "Michael Sigarlaki",
+        "Michael Speed"
+      ],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record.",
+        "HSS Series 3 article uses “Michael Speed” in the bout list and “Michael Sigarlaki” in the notable names paragraph."
+      ]
+    },
+    {
+      "name": "Nelson Julianto",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Nikita Mirzani",
+      "events": [
+        "HSS Fix 1",
+        "HSS Series 2",
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "official_fighter_profile",
+      "face_asset": "not_included_generic_game_avatar",
+      "profile_url": "https://staging-hss.holywings.id/fighters/Nikita-Mirzani",
+      "notes": [
+        "Official fighter profile lists these HSS fight-history entries."
+      ]
+    },
+    {
+      "name": "Oloan Silalahi",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Paisal Panjaitan",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Pamela Safitri",
+      "events": [
+        "HSS Series 3",
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Pangeran Februzio",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Paris Pernandes",
+      "events": [
+        "HSS Series 1",
+        "HSS Series 6"
+      ],
+      "aliases": [],
+      "verification": "official_fighter_profile",
+      "face_asset": "not_included_generic_game_avatar",
+      "profile_url": "https://staging-hss.holywings.id/fighters/Paris-Pernandes",
+      "notes": [
+        "Official fighter profile lists Series 1 and HSS Series 6 fight history."
+      ]
+    },
+    {
+      "name": "Rahul Pinem",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Raymond Gazali",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Resnu Sundava",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Riko Chen",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Roy Shakti",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Sahlan Coral",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Siva Aprilia",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Soegimitro",
+      "events": [
+        "HSS Series 4"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Steven Kennedy",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Travis R.",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    },
+    {
+      "name": "Uus",
+      "events": [
+        "HSS Series 3"
+      ],
+      "aliases": [],
+      "verification": "public_source_confirmed",
+      "face_asset": "not_included_generic_game_avatar",
+      "notes": [
+        "Name documented in cited public event/ranking source; not proof of complete career record."
+      ]
+    }
+  ]
+}

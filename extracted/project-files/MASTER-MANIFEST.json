@@ -1,0 +1,288 @@
+{
+  "project": "HSS FIGHT NIGHT",
+  "package": "Complete Master Project",
+  "created": "2026-12-09",
+  "file_count": 57,
+  "files": [
+    {
+      "path": "00-CURRENT-PROJECT/01-DESIGN/PROJECT-BRIEF.md",
+      "bytes": 623,
+      "sha256": "572f9e12e8546e6a1527dacb1f8b8e38823668532288db7081fe9c76dbc06909"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/02-ROSTER/HSS-FIGHT-NIGHT-ROSTER-FINALIZATION-V2.xlsx",
+      "bytes": 20384,
+      "sha256": "f480b4c90f465ffbf12e92c12840e2440a9b1265fec262414824ce41718ed0fb"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/02-ROSTER/README.md",
+      "bytes": 603,
+      "sha256": "27f0ee08de91af287dbe12e8d2fed8171f85d6965753c6bb452a96823031fcc3"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/02-ROSTER/roster-53-public-snapshot.json",
+      "bytes": 21827,
+      "sha256": "689aa31d23c70479153fdbb58f60073c11928182c4a80fe8d3a6bfb1014047ff"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/02-ROSTER/roster-public-snapshot.json",
+      "bytes": 21827,
+      "sha256": "689aa31d23c70479153fdbb58f60073c11928182c4a80fe8d3a6bfb1014047ff"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/QA-REPORT.json",
+      "bytes": 735,
+      "sha256": "cfab3df4cadbca0ad752f53b950c985bc124864a4bf53f9e2fff8a3e31c67080"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/README.md",
+      "bytes": 3020,
+      "sha256": "043a95382e8bb5e86c6fdf24c2e7789d66617b0e4549d7e071a6e6eba51fe8d4"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/SOURCES.md",
+      "bytes": 2203,
+      "sha256": "6b842a0217c29b23bda5cae82682600f652c93d31a4d04a2c213be3cc77fb149"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/START-MAC-LINUX.command",
+      "bytes": 48,
+      "sha256": "a31342ffd9b907817fde6abc732ab4796c52210752689b2735db0bdd37018b6e"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/START-WINDOWS.bat",
+      "bytes": 49,
+      "sha256": "eddabad2e9db9d68091686fa030ef4cf44650c7dc50772b46d483dee38549057"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/arena-led-2k.jpg",
+      "bytes": 67397,
+      "sha256": "5f7b4bedc5efbadc8fd46221a215ac6d40de5e04f6d2fc65b522a9f8314cc418"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/crowd-ambience-loop.mp3",
+      "bytes": 449140,
+      "sha256": "d01aa58a027a6ae522406306ecb5125cfd9e829e4c5044f3290158d1ebc82f02"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/hss-icon.svg",
+      "bytes": 828,
+      "sha256": "65b782fd3483d2ffa6a61ab5c3bf1a059d198cac50c2a751303d145f2191a3ee"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/mc-bell.mp3",
+      "bytes": 84994,
+      "sha256": "9d92dea3f8f8bfb856822ee21cc544c813c551b36dc4155dee2b852a1cc6645f"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/mc-decision.mp3",
+      "bytes": 91263,
+      "sha256": "95aa7767135ad32402cb7c15bdf5c7153146e208a2aebbab1027e3d16b65e934"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/mc-intro.mp3",
+      "bytes": 157405,
+      "sha256": "b0da94ec7ac71b565009204730fc4376ef5eac270ed06aa47caa26e7cadfca5b"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/mc-knockout.mp3",
+      "bytes": 87502,
+      "sha256": "b38496c962c5604e1629292c44ba9ee1ce841c6071adf9a868f271a8491ac9c2"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/mc-welcome.mp3",
+      "bytes": 158973,
+      "sha256": "f1c0d9a8099468f9e23ed80e76b77b68b09bcd5d43538462c9565dfa5f125bee"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/assets/ring-mat-2k.jpg",
+      "bytes": 597901,
+      "sha256": "3163651d4f51be8777a77ba5d405019e42bbf629453221cb696b3ac256194925"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/index.html",
+      "bytes": 39180,
+      "sha256": "3e97b80e112a3576689a3505fea8fb79cfb981a0df770f1ad907d89ecf5518dc"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/manifest.webmanifest",
+      "bytes": 487,
+      "sha256": "674f82dce64d392da116507d551dffcf221d4f24efde0385b4c24da2070258e4"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/roster.json",
+      "bytes": 21827,
+      "sha256": "689aa31d23c70479153fdbb58f60073c11928182c4a80fe8d3a6bfb1014047ff"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/serve.py",
+      "bytes": 484,
+      "sha256": "bd86262b5afa2bfbdb11b596b330e7380f29d86a5fa2748f91c9ccf8e0a59a9f"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/03-GAME/service-worker.js",
+      "bytes": 792,
+      "sha256": "9cf40529404ad6ef5ee3485ad962fe200f91678bd24e323fa176e62c5d709c04"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/ARENA/HSS_Fight_Night_Arena_Stage3.glb",
+      "bytes": 586268,
+      "sha256": "d01ecf8a1bc1da0684a8116025f3752b78312c3030c95926c99e332f18dd1414"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/ARENA/HSS_Fight_Night_Boxing_Ring_3D.glb",
+      "bytes": 56300,
+      "sha256": "a0aaee661e43c9ac4a47ba3e740bab2c2501ac57ffabd06d1a72394564767099"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/ARENA/STAGE3-ARENA-README.md",
+      "bytes": 1780,
+      "sha256": "abbe08e4adba20d0c950029f76f6171e48582208c8e793cb1ded8704a5744052"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/ASSET-STATUS.md",
+      "bytes": 772,
+      "sha256": "62cbfa94ba67e4e434e98f71ccb5bb4a50dbfd5b53bfa8b863119540e830ad02"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/CHARACTERS/HSS_Paris_Pernandes_3D_Blockout.glb",
+      "bytes": 247148,
+      "sha256": "0b869ca13859876682c4594b28b776560d8308333f2d68a16bdd15f7ce41b77e"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/TEXTURES/HSS_Arena_LED_2K.jpg",
+      "bytes": 69659,
+      "sha256": "fbaaa11c3100ae1168dcf1b857c76d46d19b092965bfb546ffb06e1e0af2b70c"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/TEXTURES/HSS_Ring_Mat_2K.jpg",
+      "bytes": 681794,
+      "sha256": "108d7597b45e509b4f04d85dd1b1434188b6613aac3e7435e2a18b89f9c44837"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/04-3D/TEXTURES/TEXTURE-ASSET-README.md",
+      "bytes": 400,
+      "sha256": "6812c27437825cde80928ae555e3e45a0579fac6f4f09f857aa3ad47bd4de984"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/05-ANIMATION/ANIMATION-STATUS.md",
+      "bytes": 424,
+      "sha256": "3f435ae6813184124e66e957a4a7256e86626667378c1bb471f686709a229bb9"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/06-AUDIO/AUDIO-STATUS.md",
+      "bytes": 581,
+      "sha256": "2a0661564a44246dc4042586890e9e7fab82238b292e1962a74ec454fd8b869b"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/07-RELEASE/ACCEPTANCE-CHECKLIST.md",
+      "bytes": 1098,
+      "sha256": "bca86b332d35b3d49599628c5e3ab96011655f8256d2573d7a836436fc9ad637"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/07-RELEASE/QA-REPORT.json",
+      "bytes": 735,
+      "sha256": "cfab3df4cadbca0ad752f53b950c985bc124864a4bf53f9e2fff8a3e31c67080"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/BUILD-07-MANIFEST.json",
+      "bytes": 511,
+      "sha256": "1739e10c1b21cce27e89b0629de244f186a50d124b9e62b7c6fc0a713f99b186"
+    },
+    {
+      "path": "00-CURRENT-PROJECT/README.md",
+      "bytes": 1307,
+      "sha256": "54b441efe4873d88f43f398eb582af6f332df2266f405fcb9ac81024b4edf9dc"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/CONCEPT-REFERENCES/a_cinematic_video_game_ui_main_menu_screenshot_for.png",
+      "bytes": 2612544,
+      "sha256": "3564db7cf3ab7fab144d78e350448dd1204af2982db3df9de8190b2d2233c752"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/CONCEPT-REFERENCES/a_detailed_composite_ui_game_concept_collage_for.png",
+      "bytes": 2227514,
+      "sha256": "25c682d5713bfc8fd807cc6b46c746c96bfb0a77031b9b019e33b8071d5e49eb"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-ARENA-3D.zip",
+      "bytes": 11638,
+      "sha256": "f0603401b36872fe005a031c58871d2d9aae95b6d3f7e683e5b47b650483f964"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-GAMEPLAY-PROTOTYPE.zip",
+      "bytes": 7628,
+      "sha256": "627f9dba55a9031e3610be1c96fcf48790f7be3b0fe598073967b89fb23442ef"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-MASTER-BUILD-06.zip",
+      "bytes": 219872,
+      "sha256": "5af31f4b96669314e6cb87be566066fabe6e6801451dcf704db8be7689ef5917"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-MASTER-BUILD-07.zip",
+      "bytes": 2483610,
+      "sha256": "0fc5f73ab5744ce886ccd63fab4455584ea3334b8e540d7007b0c5ea8ad7afe0"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-MASTER-PROJECT-STAGE3.zip",
+      "bytes": 193093,
+      "sha256": "fa3cd4e3dbd9f61a10cf54f25e819c339da61c9296bdb0174afa69360fa9574f"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-MASTER-PROJECT.zip",
+      "bytes": 131384,
+      "sha256": "04085f999c0d73f3d7d2f1b610fbbd796bde4ed19c481abbc7933cab1e1c7567"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-PHASE-02-03-FINALIZATION-PACK.zip",
+      "bytes": 268763,
+      "sha256": "18d5dce8ee07d5da3541bb290625c675d34aeb69c09796170d7e7802a3e3385b"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-PROTOTYPE-NO-LOGIN.zip",
+      "bytes": 6719,
+      "sha256": "18ae65e9a97f514b1bb6ee753b1a74797ef07aa5d7d0eb963136f3c46f9e63a0"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-FIGHT-NIGHT-PROTOTYPE.zip",
+      "bytes": 7109,
+      "sha256": "d384eb5c372598f6d1aa5800adb88867e3e6cbe72a5a8c05c8f16f928875fe85"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLIER-PROTOTYPES/HSS-PARIS-PERNANDES-3D-BLOCKOUT.zip",
+      "bytes": 80549,
+      "sha256": "ef903a1d6c1606e0e0de16974678d6eaa3ce24710d28b65112517b5e17c5f95f"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLY-ARCADE-SOURCE/README.md",
+      "bytes": 1185,
+      "sha256": "b7f7449ecd97af399e3fa547a037e8c2f897c4adad406c810967eb201a37a591"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLY-ARCADE-SOURCE/SOURCES.md",
+      "bytes": 398,
+      "sha256": "6b5da6eb52404a2058d7a2ba19a22517dd86983dd56c5a7d06621749e40c6887"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/EARLY-ARCADE-SOURCE/index.html",
+      "bytes": 17539,
+      "sha256": "d23060fd72e571d73eca7529866f6ca6dc30317f3a87468d9ee944da8d030ede"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/ROSTER-RESEARCH/HSS-FIGHT-NIGHT-ROSTER-FINALIZATION-V2.xlsx",
+      "bytes": 20384,
+      "sha256": "f480b4c90f465ffbf12e92c12840e2440a9b1265fec262414824ce41718ed0fb"
+    },
+    {
+      "path": "01-SUPPORTING-MATERIALS/ROSTER-RESEARCH/HSS-FIGHT-NIGHT-ROSTER-RESEARCH-V1.xlsx",
+      "bytes": 14473,
+      "sha256": "d9cdec36212a08d1c18c14f6fcab2218e02de66eab06c2fb9516e8ba57792043"
+    },
+    {
+      "path": "README-FIRST.md",
+      "bytes": 1834,
+      "sha256": "89c349963ff07a7f19bef31e7e529d5e804859c8d5dd990a5a2a9b1ef0d78525"
+    }
+  ]
+}

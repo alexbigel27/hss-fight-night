@@ -1,0 +1,18 @@
+{
+  "build": "0.7",
+  "checks": {
+    "inline_javascript": "passed (node --check)",
+    "ring_texture": "passed (2048x1536 JPEG)",
+    "arena_led_texture": "passed (2048x1024 JPEG)",
+    "announcer_audio": "5 MP3 clips decoded by ffprobe",
+    "crowd_ambience": "MP3 decoded by ffprobe",
+    "roster_json": "valid JSON",
+    "glb_models": "headers and declared lengths valid",
+    "zip_integrity": "pending"
+  },
+  "limitations": [
+    "No real iPhone/PC browser execution performed in this environment.",
+    "Character likeness, professional rigging/mocap, and complete historical roster remain unfinished.",
+    "MC recordings are synthetic Indonesian voice assets, not a professional human recording or real announcer voice."
+  ]
+}

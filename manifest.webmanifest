@@ -1,0 +1,19 @@
+{
+  "name": "HSS FIGHT NIGHT",
+  "short_name": "HSS FIGHT NIGHT",
+  "description": "Independent browser boxing game prototype with documented HSS/HSN roster snapshot.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "assets/hss-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

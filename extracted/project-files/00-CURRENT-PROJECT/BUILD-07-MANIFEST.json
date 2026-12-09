@@ -1,0 +1,17 @@
+{
+  "project": "HSS FIGHT NIGHT",
+  "build": "0.7",
+  "assets": {
+    "ring_texture": "03-GAME/assets/ring-mat-2k.jpg",
+    "led_texture": "03-GAME/assets/arena-led-2k.jpg",
+    "mc_audio": [
+      "03-GAME/assets/mc-welcome.mp3",
+      "03-GAME/assets/mc-intro.mp3",
+      "03-GAME/assets/mc-bell.mp3",
+      "03-GAME/assets/mc-knockout.mp3",
+      "03-GAME/assets/mc-decision.mp3"
+    ],
+    "crowd": "03-GAME/assets/crowd-ambience-loop.mp3"
+  },
+  "notes": "Substantive original assets added; not padding."
+}

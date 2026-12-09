@@ -1,0 +1,18 @@
+HSS FIGHT NIGHT — GITHUB PAGES PACKAGE
+
+IMPORTANT: Do NOT upload this ZIP as a ZIP file and expect Pages to run it.
+1. Extract this ZIP.
+2. Upload ALL extracted contents to the ROOT of your GitHub repository.
+3. Confirm index.html is directly at repository root (not inside another folder).
+4. Repository > Settings > Pages.
+5. Build and deployment: Deploy from a branch.
+6. Branch: main; Folder: /(root); Save.
+7. Wait for deployment, then open https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+
+The root contains the playable web entry point and assets/.
+The project-files/ folder preserves roster research, 3D models, documentation,
+earlier prototypes, and source materials for continued development.
+
+This is a web prototype, not a completed AAA game. Keep the repository public
+for the simplest GitHub Pages setup. If the page loads old files, refresh Safari
+or clear website data because service workers can cache older builds.

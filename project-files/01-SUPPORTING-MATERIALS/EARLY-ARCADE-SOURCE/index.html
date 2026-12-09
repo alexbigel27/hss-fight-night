@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#08090c"><title>HSS FIGHT NIGHT</title>
+<style>
+:root{--gold:#e7bd70;--red:#e43a40;--ink:#07080b}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050608;color:#fff;font-family:Arial,Helvetica,sans-serif;touch-action:none}
+#game{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 20%,#3c2520 0,#111116 48%,#050608 100%)}
+canvas{display:block;width:100%;height:100%}
+#hud{position:absolute;inset:0;pointer-events:none;padding:clamp(8px,2vw,24px)}
+.brand{position:absolute;top:3%;left:50%;transform:translateX(-50%);font-weight:1000;font-style:italic;letter-spacing:3px;color:var(--gold);font-size:clamp(13px,2vw,24px);text-shadow:0 2px 12px #000}
+.fighterHud{position:absolute;top:4%;width:34%;max-width:480px}.fighterHud.left{left:3%}.fighterHud.right{right:3%;text-align:right}
+.name{font-weight:1000;font-size:clamp(12px,2vw,22px);letter-spacing:1px;text-shadow:0 2px 5px #000}.record{font-size:clamp(8px,1vw,12px);color:#c9c4bd;margin-top:3px}
+.bar{height:clamp(10px,1.5vw,17px);background:#261b1b;border:1px solid #b58b53;border-radius:3px;margin-top:6px;overflow:hidden;box-shadow:0 3px 8px #000}.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#a51e27,#ed4c42,#f3b65d);transition:width .18s}
+.stamina{height:5px;background:#333;margin-top:4px}.stamina i{display:block;width:100%;height:100%;background:#d8bc6a}
+.timer{position:absolute;top:4%;left:50%;transform:translateX(-50%);text-align:center;background:#0b0c10d9;border:1px solid #a77c44;padding:7px 18px;min-width:92px;clip-path:polygon(10% 0,90% 0,100% 100%,0 100%)}.timer b{display:block;font-size:clamp(20px,3vw,34px);font-variant-numeric:tabular-nums}.timer small{font-size:9px;color:var(--gold);letter-spacing:2px}
+#message{position:absolute;top:22%;left:50%;transform:translateX(-50%);font-size:clamp(20px,4vw,48px);font-weight:1000;font-style:italic;text-align:center;text-shadow:0 4px 12px #000;letter-spacing:2px;white-space:nowrap}
+#controls{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:space-between;align-items:end;padding:0 4%;pointer-events:auto}
+.pad{display:grid;grid-template-columns:repeat(2,clamp(54px,8vw,86px));gap:8px}.actions{display:grid;grid-template-columns:repeat(3,clamp(58px,8.5vw,94px));gap:8px}
+.ctrl{height:clamp(48px,8vh,74px);border:1px solid #b58b53;border-radius:12px;background:linear-gradient(145deg,#252329eF,#090a0deF);color:#f5d89b;font-weight:1000;font-size:clamp(10px,1.4vw,14px);box-shadow:0 5px 14px #0009;user-select:none;-webkit-user-select:none;touch-action:none}
+.ctrl:active,.ctrl.down{background:linear-gradient(145deg,#9a252a,#511318);transform:scale(.96);color:#fff}
+.ctrl.def{border-color:#777}.ctrl.attack{border-color:#d24b42}.ctrl span{display:block;font-size:clamp(16px,2.2vw,23px);margin-bottom:2px}
+#startScreen,#pauseScreen,#portrait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(120deg,#08090cf2,#140f10eF);z-index:5}
+.panel{width:min(620px,90vw);padding:clamp(20px,4vw,42px);text-align:center;border:1px solid #8e693b;background:linear-gradient(145deg,#17171beF,#08090cf5);box-shadow:0 18px 70px #000;border-radius:14px}
+.logo{font-weight:1000;font-style:italic;font-size:clamp(34px,7vw,72px);line-height:.9;color:var(--gold);text-shadow:0 4px 24px #a65b2b66}.sub{font-size:11px;letter-spacing:4px;color:#ddd;margin:12px 0 22px}
+.primary{border:1px solid #f4d18d;background:linear-gradient(110deg,#8d5729,#f0cc82,#a36a32);color:#17100a;font-weight:1000;letter-spacing:1px;padding:15px 28px;border-radius:7px;font-size:14px;min-width:190px}
+.secondary{border:1px solid #6f5838;background:#15161a;color:#f2d18e;padding:12px 20px;border-radius:7px;font-weight:900}
+.note{font-size:11px;line-height:1.5;color:#aaa;margin-top:18px}
+#portrait{display:none;z-index:10;background:#050608f5}.rotateIcon{font-size:56px;color:var(--gold);margin-bottom:15px}
+#pauseBtn{position:absolute;right:3%;top:16%;pointer-events:auto;background:#08090bbd;border:1px solid #967044;color:#f2d18e;border-radius:50%;width:42px;height:42px;font-size:17px}
+#result{position:absolute;inset:0;z-index:6;display:none;align-items:center;justify-content:center;background:#050608df}
+@media(orientation:portrait) and (max-width:900px){#portrait{display:flex}#controls{opacity:.25}}
+@media(orientation:landscape) and (max-height:430px){.fighterHud{top:2%}.timer{top:2%;padding:4px 14px}.record{display:none}.bar{margin-top:3px}.stamina{height:3px}#controls{padding:0 2%;bottom:5px}.ctrl{height:48px}.pad,.actions{gap:5px}}
+</style></head>
+<body>
+<div id="game"><canvas id="scene"></canvas>
+<div id="hud">
+ <div class="brand">HSS FIGHT NIGHT</div>
+ <div class="fighterHud left"><div class="name">PARIS PERNANDES</div><div class="record">PLAYER 1 · RED CORNER</div><div class="bar"><i id="pHealth"></i></div><div class="stamina"><i id="pStamina"></i></div></div>
+ <div class="fighterHud right"><div class="name">CPU CHALLENGER</div><div class="record">BLUE CORNER · DEMO OPPONENT</div><div class="bar"><i id="eHealth"></i></div><div class="stamina"><i id="eStamina"></i></div></div>
+ <div class="timer"><small id="round">ROUND 1</small><b id="clock">03:00</b></div>
+ <div id="message">READY?</div>
+ <button id="pauseBtn" onclick="pauseGame()">Ⅱ</button>
+ <div id="controls">
+  <div class="pad">
+   <button class="ctrl" data-move="left"><span>◀</span>LEFT</button><button class="ctrl" data-move="right"><span>▶</span>RIGHT</button>
+   <button class="ctrl" data-move="back"><span>↙</span>BACK</button><button class="ctrl" data-move="forward"><span>↗</span>FORWARD</button>
+  </div>
+  <div class="actions">
+   <button class="ctrl attack" data-hit="jab"><span>👊</span>JAB</button><button class="ctrl attack" data-hit="cross"><span>🥊</span>CROSS</button><button class="ctrl attack" data-hit="hook"><span>💥</span>HOOK</button>
+   <button class="ctrl def" data-act="block"><span>🛡</span>BLOCK</button><button class="ctrl def" data-act="dodge"><span>↝</span>DODGE</button><button class="ctrl attack" data-hit="upper"><span>⬆</span>UPPERCUT</button>
+  </div>
+ </div>
+</div>
+<div id="startScreen"><div class="panel"><div class="logo">HSS<br>FIGHT NIGHT</div><div class="sub">STEP INTO THE RING</div><button class="primary" onclick="startGame()">MULAI BERTANDING</button><div style="margin-top:12px"><button class="secondary" onclick="toggleHelp()">CARA BERMAIN</button></div><div id="help" class="note" style="display:none">Gunakan tombol arah untuk bergerak. JAB, CROSS, HOOK, dan UPPERCUT untuk menyerang. BLOCK dan DODGE untuk bertahan. Di PC gunakan WASD + J/K/L/U dan Space.</div><div class="note">Prototype gameplay awal · koneksi internet tidak diperlukan untuk menjalankan arena ini.</div></div></div>
+<div id="pauseScreen" style="display:none"><div class="panel"><div class="logo" style="font-size:42px">PAUSED</div><p class="note">Pertandingan dijeda.</p><button class="primary" onclick="resumeGame()">LANJUTKAN</button><div style="margin-top:10px"><button class="secondary" onclick="resetGame()">ULANGI</button></div><div style="margin-top:10px"><button class="secondary" onclick="backToMenu()">MENU UTAMA</button></div></div></div>
+<div id="result"><div class="panel"><div class="logo" id="resultTitle">KNOCKOUT</div><p id="resultText" class="sub">PARIS PERNANDES MENANG</p><button class="primary" onclick="resetGame()">BERTANDING LAGI</button><div style="margin-top:10px"><button class="secondary" onclick="backToMenu()">MENU UTAMA</button></div></div></div>
+<div id="portrait"><div class="panel"><div class="rotateIcon">⟳</div><div class="logo" style="font-size:32px">PUTAR HP KAMU</div><p class="note">HSS FIGHT NIGHT dimainkan dalam posisi horizontal (landscape).</p></div></div>
+</div>
+<script>
+const canvas=document.getElementById('scene'),ctx=canvas.getContext('2d');
+let W=0,H=0,dpr=1,raf=0,last=0,gameOn=false,paused=false,ended=false;
+let player={x:.34,y:0,hp:100,st:100,attack:0,hit:0,guard:0,dodge:0,move:0};
+let enemy={x:.66,y:0,hp:100,st:100,attack:0,hit:0,guard:0,dodge:0,move:0};
+let seconds=180,round=1,aiWait=1.4,keys={},touch={},particles=[],shake=0,logTimer=0;
+const $=id=>document.getElementById(id);
+function resize(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;canvas.width=Math.floor(W*dpr);canvas.height=Math.floor(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0)}
+addEventListener('resize',resize);resize();
+function msg(s){$('message').textContent=s;logTimer=1.4}
+function toggleHelp(){let e=$('help');e.style.display=e.style.display==='none'?'block':'none'}
+function startGame(){ $('startScreen').style.display='none';$('pauseScreen').style.display='none';$('result').style.display='none';resetState();gameOn=true;paused=false;msg('FIGHT!');last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}
+function resetState(){player={x:.34,y:0,hp:100,st:100,attack:0,hit:0,guard:0,dodge:0,move:0};enemy={x:.66,y:0,hp:100,st:100,attack:0,hit:0,guard:0,dodge:0,move:0};seconds=180;round=1;aiWait=1.3;particles=[];ended=false;updateHud()}
+function resetGame(){startGame()}
+function pauseGame(){if(!gameOn||ended)return;paused=true;gameOn=false;$('pauseScreen').style.display='flex'}
+function resumeGame(){paused=false;gameOn=true;$('pauseScreen').style.display='none';last=performance.now();raf=requestAnimationFrame(loop)}
+function backToMenu(){gameOn=false;paused=false;$('pauseScreen').style.display='none';$('result').style.display='none';$('startScreen').style.display='flex';msg('READY?')}
+function finish(who,why){ended=true;gameOn=false;$('resultTitle').textContent=why;$('resultText').textContent=who==='player'?'PARIS PERNANDES MENANG':'CPU CHALLENGER MENANG';$('result').style.display='flex'}
+function updateHud(){$('pHealth').style.width=player.hp+'%';$('eHealth').style.width=enemy.hp+'%';$('pStamina').style.width=player.st+'%';$('eStamina').style.width=enemy.st+'%';$('clock').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(Math.floor(seconds%60)).padStart(2,'0');$('round').textContent='ROUND '+round}
+function spawn(x,y,n=8,color='#e8b56c'){for(let i=0;i<n;i++)particles.push({x,y,vx:(Math.random()-.5)*230,vy:(Math.random()-.7)*190,life:.3+Math.random()*.45,c:color})}
+function strike(who,type){if(!gameOn||ended)return;let a=who==='p'?player:enemy,b=who==='p'?enemy:player;if(a.st<8||a.attack>0)return;let cost={jab:8,cross:12,hook:15,upper:18}[type];a.st=Math.max(0,a.st-cost);a.attack=type==='jab'?.22:.34;let dist=Math.abs(a.x-b.x);if(dist<.37){let damage={jab:5,cross:8,hook:11,upper:14}[type];if(b.guard>0)damage*=.22;if(b.dodge>0)damage=0;if(damage>0){b.hp=Math.max(0,b.hp-damage);b.hit=.22;shake=5;spawn(W*(b.x),H*.56,10,'#e9bd75');msg(type.toUpperCase()+' CONNECT!')}else msg('ATTACK DIBLOK / DIHINDARI');if(b.hp<=0)finish(who,'KNOCKOUT')}else msg('MISS! JAGA JARAK')}
+function defend(act){if(!gameOn)return;if(act==='block'){player.guard=.5;player.st=Math.max(0,player.st-2);msg('BLOCK')}else{player.dodge=.32;player.x=Math.max(.16,Math.min(.84,player.x+(enemy.x>player.x?-.045:.045)));msg('DODGE')}}
+function actionMove(dir,on){touch[dir]=on}
+document.querySelectorAll('[data-move]').forEach(b=>{let d=b.dataset.move;b.addEventListener('pointerdown',e=>{e.preventDefault();b.classList.add('down');actionMove(d,true)});['pointerup','pointercancel','pointerleave'].forEach(ev=>b.addEventListener(ev,()=>{b.classList.remove('down');actionMove(d,false)}))});
+document.querySelectorAll('[data-hit]').forEach(b=>b.addEventListener('pointerdown',e=>{e.preventDefault();b.classList.add('down');strike('p',b.dataset.hit)}));
+document.querySelectorAll('[data-act]').forEach(b=>b.addEventListener('pointerdown',e=>{e.preventDefault();b.classList.add('down');defend(b.dataset.act);setTimeout(()=>b.classList.remove('down'),180)}));
+addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(['j','k','l','u',' '].includes(e.key.toLowerCase()))e.preventDefault();if(e.repeat)return;let m={j:'jab',k:'cross',l:'hook',u:'upper'}[e.key.toLowerCase()];if(m)strike('p',m);if(e.key===' ')defend('block')});
+addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
+function update(dt){if(!gameOn)return;seconds-=dt;if(seconds<=0){if(round<3){round++;seconds=180;player.hp=Math.min(100,player.hp+8);enemy.hp=Math.min(100,enemy.hp+8);msg('ROUND '+round)}else finish(player.hp>=enemy.hp?'player':'enemy','DECISION');}
+let dx=0;if(keys.a||keys.arrowleft||touch.left)dx-=1;if(keys.d||keys.arrowright||touch.right)dx+=1;if(keys.w||keys.arrowup||touch.forward)player.y=-.025;if(keys.s||keys.arrowdown||touch.back)player.y=.025;player.x=Math.max(.16,Math.min(.48,player.x+dx*dt*.32));if(!touch.forward&&!touch.back&&!keys.w&&!keys.s&&!keys.arrowup&&!keys.arrowdown)player.y*=.85;
+player.attack=Math.max(0,player.attack-dt);player.hit=Math.max(0,player.hit-dt);player.guard=Math.max(0,player.guard-dt);player.dodge=Math.max(0,player.dodge-dt);player.st=Math.min(100,player.st+dt*10);
+let dist=enemy.x-player.x;if(dist>.32)enemy.x-=dt*.13;else if(dist<.24)enemy.x+=dt*.07;enemy.x=Math.max(.52,Math.min(.84,enemy.x));enemy.attack=Math.max(0,enemy.attack-dt);enemy.guard=Math.max(0,enemy.guard-dt);enemy.hit=Math.max(0,enemy.hit-dt);enemy.dodge=Math.max(0,enemy.dodge-dt);enemy.st=Math.min(100,enemy.st+dt*8);aiWait-=dt;if(aiWait<=0&&Math.abs(dist)<.38&&enemy.st>15){if(Math.random()<.23){enemy.guard=.35;msg('LAWAN BLOCK')}else strike('e',['jab','cross','hook'][Math.floor(Math.random()*3)]);aiWait=.8+Math.random()*1.2}else if(aiWait<=0)aiWait=.5;
+if(logTimer>0){logTimer-=dt;if(logTimer<=0)$('message').textContent=''}shake=Math.max(0,shake-dt*18);particles=particles.filter(p=>{p.life-=dt;p.x+=p.vx*dt/W;p.y+=p.vy*dt/H;p.vy+=250*dt;return p.life>0});updateHud()}
+function drawFighter(f,isPlayer){let x=W*f.x,y=H*(.69+f.y),scale=Math.min(W/1000,H/600)*1.15;ctx.save();ctx.translate(x,y);ctx.scale((isPlayer?1:-1)*scale,scale);let bob=Math.sin(performance.now()/160+(isPlayer?0:2))*(f.attack?1:2);ctx.translate(0,bob);
+let skin='#b77a55',dark='#673f31',glove=isPlayer?'#c52d35':'#d9d9d4',short=isPlayer?'#191b22':'#23314a';
+ctx.shadowColor='#000';ctx.shadowBlur=18;ctx.fillStyle('#000');ctx.beginPath();ctx.ellipse(0,5,58,12,0,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;
+ctx.fillStyle=skin;ctx.fillRect(-24,-110,17,65);ctx.fillRect(7,-110,17,65);
+ctx.fillStyle=short;ctx.beginPath();ctx.moveTo(-30,-70);ctx.lineTo(30,-70);ctx.lineTo(27,-30);ctx.lineTo(4,-30);ctx.lineTo(0,-60);ctx.lineTo(-5,-30);ctx.lineTo(-29,-30);ctx.closePath();ctx.fill();ctx.strokeStyle=isPlayer?'#d7ad65':'#8aa3c8';ctx.lineWidth=3;ctx.stroke();
+ctx.fillStyle=skin;ctx.beginPath();ctx.moveTo(-27,-178);ctx.quadraticCurveTo(-39,-145,-28,-105);ctx.lineTo(28,-105);ctx.quadraticCurveTo(39,-145,27,-178);ctx.closePath();ctx.fill();
+ctx.fillStyle=dark;ctx.beginPath();ctx.arc(0,-190,22,0,Math.PI*2);ctx.fill();ctx.fillStyle=skin;ctx.beginPath();ctx.ellipse(0,-188,18,23,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#201612';ctx.fillRect(-18,-207,36,9);
+let punch=f.attack>0;let armY=punch?-156:-145;ctx.strokeStyle=skin;ctx.lineWidth=15;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-22,-166);ctx.lineTo(punch?30:-43,armY);ctx.stroke();ctx.beginPath();ctx.moveTo(22,-166);ctx.lineTo(punch?58:42,-150);ctx.stroke();
+ctx.fillStyle=glove;ctx.beginPath();ctx.arc(punch?30:-43,armY,14,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(punch?58:42,-150,14,0,Math.PI*2);ctx.fill();ctx.restore()}
+function draw(){ctx.clearRect(0,0,W,H);ctx.save();if(shake)ctx.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);
+let grd=ctx.createRadialGradient(W*.5,H*.22,10,W*.5,H*.45,W*.7);grd.addColorStop(0,'#594039');grd.addColorStop(.45,'#1a171b');grd.addColorStop(1,'#08090c');ctx.fillStyle=grd;ctx.fillRect(0,0,W,H);
+// spotlights
+for(let i=0;i<5;i++){let x=W*(.1+i*.2);let g=ctx.createLinearGradient(x,0,x+(i-2)*90,H*.65);g.addColorStop(0,'#fff5d522');g.addColorStop(1,'#fff5d500');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x-25,0);ctx.lineTo(x+25,0);ctx.lineTo(x+(i-2)*140,H*.68);ctx.lineTo(x+(i-2)*70,H*.68);ctx.fill()}
+// crowd
+for(let i=0;i<120;i++){let x=(i/120)*W,y=H*(.34+(i%5)*.025);ctx.fillStyle=['#17171b','#242126','#30272a','#111318'][i%4];ctx.beginPath();ctx.arc(x,y,3+(i%3),0,Math.PI*2);ctx.fill()}
+// ring perspective
+ctx.fillStyle='#bcb8b1';ctx.beginPath();ctx.moveTo(W*.18,H*.48);ctx.lineTo(W*.82,H*.48);ctx.lineTo(W*.96,H*.84);ctx.lineTo(W*.04,H*.84);ctx.closePath();ctx.fill();ctx.fillStyle='#ddd7cb';ctx.beginPath();ctx.moveTo(W*.2,H*.5);ctx.lineTo(W*.8,H*.5);ctx.lineTo(W*.91,H*.8);ctx.lineTo(W*.09,H*.8);ctx.closePath();ctx.fill();ctx.fillStyle='#a52b32';ctx.fillRect(W*.1,H*.59,W*.8,5);ctx.fillStyle='#f2f0e9';ctx.fillRect(W*.07,H*.68,W*.86,5);ctx.fillStyle='#b52d34';ctx.fillRect(W*.04,H*.78,W*.92,6);
+ctx.strokeStyle='#eee';ctx.lineWidth=4;for(let y of [.56,.68,.8]){ctx.beginPath();ctx.moveTo(W*.07,H*y);ctx.lineTo(W*.93,H*y);ctx.stroke()}
+drawFighter(player,true);drawFighter(enemy,false);
+particles.forEach(p=>{ctx.globalAlpha=Math.max(0,p.life*2);ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x*W,p.y*H,3,0,7);ctx.fill()});ctx.globalAlpha=1;ctx.restore();
+}
+function loop(t){if(!gameOn)return;let dt=Math.min(.04,(t-last)/1000||0);last=t;update(dt);draw();raf=requestAnimationFrame(loop)}
+draw();
+</script></body></html>
